@@ -16,7 +16,8 @@ permissions:
 jobs:
   validate:
     name: Build and test
-    runs-on: ubuntu-latest
+    # Playwright 1.56.1 does not support the ubuntu26.04 image currently used by ubuntu-latest.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
 
     steps:
